@@ -335,7 +335,7 @@ function Contact() {
       </p>
 
       <a
-        href="estellemichael0123@gmail.com"
+        href="mailto:estellemichael0123@gmail.com"
         className="button button-light"
       >
         Get In Touch <ArrowUpRight size={17} />
