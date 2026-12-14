@@ -1,14 +1,8 @@
 import { useState } from "react";
-import {
-  ArrowRight,
-  ArrowUpRight,
-  Menu,
-  X,
-  Sparkles,
-} from "lucide-react";
+import { ArrowRight, ArrowUpRight, Menu, X, Sparkles } from "lucide-react";
 import { motion } from "framer-motion";
 
- import {
+import {
   SiHtml5,
   SiJavascript,
   SiReact,
@@ -85,11 +79,7 @@ function Navbar() {
 
       <nav className={menuOpen ? "nav-links open" : "nav-links"}>
         {links.map(([label, href]) => (
-          <a
-            key={label}
-            href={href}
-            onClick={() => setMenuOpen(false)}
-          >
+          <a key={label} href={href} onClick={() => setMenuOpen(false)}>
             {label}
           </a>
         ))}
@@ -117,11 +107,7 @@ function Hero() {
       <div className="hero-decoration decoration-two" />
 
       <div className="hero-content">
-        <motion.div
-          variants={fadeUp}
-          initial="hidden"
-          animate="visible"
-        >
+        <motion.div variants={fadeUp} initial="hidden" animate="visible">
           <span className="eyebrow">
             <Sparkles size={13} /> FRONTEND DEVELOPER
           </span>
@@ -135,9 +121,8 @@ function Hero() {
           </h1>
 
           <p className="hero-description">
-            Hello, I'm ESTRIA. I create beautiful, responsive
-            and meaningful digital experiences through
-            thoughtful design and clean code.
+            Hello, I'm ESTRIA. I create beautiful, responsive and meaningful
+            digital experiences through thoughtful design and clean code.
           </p>
 
           <div className="hero-actions">
@@ -210,16 +195,14 @@ function About() {
         </h2>
 
         <p>
-          I'm a frontend developer passionate about
-          transforming ideas into beautiful digital
-          experiences. I enjoy exploring creative layouts,
-          building responsive interfaces and bringing
-          designs to life with code.
+          I'm a frontend developer passionate about transforming ideas into
+          beautiful digital experiences. I enjoy exploring creative layouts,
+          building responsive interfaces and bringing designs to life with code.
         </p>
 
         <p>
-          Every project is an opportunity to learn,
-          experiment and create something meaningful.
+          Every project is an opportunity to learn, experiment and create
+          something meaningful.
         </p>
 
         <a href="#contact" className="button button-outline">
@@ -253,8 +236,8 @@ function Projects() {
         </div>
 
         <p>
-          A selection of digital experiences crafted
-          with creativity and attention to detail.
+          A selection of digital experiences crafted with creativity and
+          attention to detail.
         </p>
       </div>
 
@@ -329,17 +312,27 @@ function Contact() {
         <em>something beautiful.</em>
       </h2>
 
-      <p>
-        Have an idea, project or opportunity?
-        I'd love to hear from you.
-      </p>
+      <p>Have an idea, project or opportunity? I'd love to hear from you.</p>
 
-      <a
-        href="mailto:estellemichael0123@gmail.com"
-        className="button button-light"
-      >
-        Get In Touch <ArrowUpRight size={17} />
-      </a>
+      <div className="contact-buttons">
+        {/* EMAIL BUTTON */}
+        <a
+          href="mailto:estellemichael0123@gmail.com"
+          className="button button-light"
+        >
+          Email Me <ArrowUpRight size={17} />
+        </a>
+
+        {/* WHATSAPP BUTTON */}
+        <a
+          href="https://wa.me/2347072383151"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="button button-whatsapp"
+        >
+          WhatsApp Me <ArrowUpRight size={17} />
+        </a>
+      </div>
     </section>
   );
 }
